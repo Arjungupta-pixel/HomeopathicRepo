@@ -1,0 +1,2 @@
+# HomeopathicRepo
+Ai repertory 
